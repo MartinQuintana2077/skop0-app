@@ -1,0 +1,8 @@
+{
+  "latest_version": "1.4.0",
+  "download_url": "https://github.com/MartinQuintana2077/skop0-app/releases/download/v1.4.0/Skop0_Setup_v1.4.0.exe",
+  "changelog": "• Auditoría de Seguridad Práctica: detección no destructiva de Telnet/FTP/VNC/RDP/DBs expuestas, certificados SSL/TLS vencidos y flujos RTSP sin contraseña.\n• Índice de Salud de la Red (0–100) y guías de remediación paso a paso en español para cada hallazgo y CVE.\n• Panel Lateral de Herramientas en Vivo: gráfico de latencia Ping RTT en tiempo real, Abrir Web, Re-escanear host, chequeo TLS/RTSP y Wake-on-LAN con confirmación explícita.\n• Comparador de Auditorías (Diff): identifica equipos nuevos, desconectados y cambios de puertos/CVEs/IP entre dos escaneos.\n• Exportación de Informes Ejecutivos PDF y CSV para Excel, detección automática de nombres reales (Cast/Roku/Samsung/HTTP/TLS) y diseño limpio sin halos saturados.",
+  "size_mb": 51.4,
+  "mandatory": false,
+  "published_at": "2026-12-01"
+}
